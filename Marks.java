@@ -25,7 +25,8 @@ public class Marks {
             System.out.println("3. Get average for a subject");
             System.out.println("4. Get average for a student");
             System.out.println("5. Get total mark of a student");
-            System.out.println("6. Exit");
+            System.out.println("6. Display Grades");
+            System.out.println("7. Exit");
 
             System.out.print("Enter your choice: ");
             int choice = input.nextInt();
@@ -137,7 +138,35 @@ public class Marks {
 
                     break;
 
-                case 6:
+                    case 6:
+
+    System.out.println("\nStudent\tMathematics\tChemistry\tPhysics");
+
+    for (int i = 1; i <= n; i++) {
+
+        System.out.print(i + "\t");
+
+        for (int j = 1; j <= 3; j++) {
+
+            if (marks[i][j] >= 90)
+                System.out.print("Grade A\t\t");
+            else if (marks[i][j] >= 80)
+                System.out.print("Grade B\t\t");
+            else if (marks[i][j] >= 70)
+                System.out.print("Grade C\t\t");
+            else if (marks[i][j] >= 60)
+                System.out.print("Grade D\t\t");
+            else
+                System.out.print("Fail\t\t");
+        }
+
+        System.out.println();
+    }
+
+               break;
+
+
+                case 7:
 
                     System.out.println("Program Ended.");
                     input.close();
